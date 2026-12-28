@@ -12,5 +12,5 @@ my reading habits/interest
 - SQLite
 - Streamlit
 - Pandas
-## Project Status
+## project Status
 Currently in development.
