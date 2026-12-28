@@ -162,6 +162,3 @@ st.download_button(
     file_name="sample_reading_log.csv",
     mime="text/csv"
 )
-git add demo.py
-git commit -m "Add read-only public portfolio demonstration"
-git push
